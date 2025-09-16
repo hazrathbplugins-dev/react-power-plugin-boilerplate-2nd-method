@@ -7,12 +7,16 @@ import './index.scss';
 
 const App = () => {
     return (
+        <>
         <HashRouter>
             <Routes>
-                <Route path="/" element={<Dashboard />} />
-                <Route path="/settings" element={<Settings />} />
+                <Route path="/" element={<Dashboard />} >
+                    <Route index element={<p>Welcome</p>} />
+                    <Route path="/settings" element={<Settings />} />
+                </Route>
             </Routes>
         </HashRouter>
+        </>
     );
 };
 
