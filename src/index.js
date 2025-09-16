@@ -3,7 +3,7 @@ import { createRoot } from '@wordpress/element';
 import { HashRouter, Routes, Route } from 'react-router-dom';
 import Dashboard from './Dashboard';
 import Settings from './Settings';
-import './index.css';
+import './index.scss';
 
 const App = () => {
     return (

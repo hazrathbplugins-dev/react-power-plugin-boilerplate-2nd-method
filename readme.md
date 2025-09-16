@@ -37,3 +37,15 @@ To Install react follow the step( This in 2nd method):
 --You only need to create a webpack.config.js file if you have a very specific, advanced use case that the default configuration doesn't cover. For all standard React development within a WordPress plugin, the provided scripts are all you need.
 
 webpack.config.js
+
+
+const { CleanWebpackPlugin } = require('clean-webpack-plugin');
+const defaultConfig = require( '@wordpress/scripts/config/webpack.config' );
+
+module.exports = {
+	...defaultConfig,
+	plugins: [
+		...defaultConfig.plugins,
+		new CleanWebpackPlugin(),
+	],
+};
